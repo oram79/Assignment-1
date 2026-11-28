@@ -1,5 +1,4 @@
 ## Script 3 ##
-Clear-Host
 
 write-host "Selective File Backup"
 
