@@ -2,7 +2,7 @@ do {
     Write-Host "Temperature Converter"
     Write-Host "1. Convert Celsius to Fahrenheit"
     Write-Host "2. Convert Fahrenheit to Celsius"
-    Write-Host "3. Quit"
+    Write-Host "Q. Quit"
     Write-Host ""
     $choice = Read-Host "Enter your choice"
 
@@ -16,11 +16,11 @@ do {
         $celsius = ($fahrenheit - 32) * 5 / 9
         Write-Host "$fahrenheit Fahrenheit = $celsius Celsius"
     }
-    elseif ($choice -eq "3") {
+    elseif ($choice -eq "Q") {
         Write-Host "Bye"
     }
     else {
         Write-Host "Invalid choice. Enter 1, 2 or 3."
     }
 
-} while ($choice -ne "3")
+} while ($choice -ne "Q")
