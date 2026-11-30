@@ -12,17 +12,19 @@ do {
         $celsius = [double](Read-Host "Enter the temperature in Celsius")
         $fahrenheit = ($celsius * 9 / 5) + 32
         write-Host "$celsius Celsius = $fahrenheit Fahrenheit"
+        Write-Host ""
     }
     elseif ($choice -eq "2") {
         $fahrenheit = [double](Read-Host "Enter the temperature in Fahrenheit")
         $celsius = ($fahrenheit - 32) * 5 / 9
         Write-Host "$fahrenheit Fahrenheit = $celsius Celsius"
+        Write-Host ""
     }
     elseif ($choice -eq "Q") {
-        Write-Host "Bye"
+        Write-Host "Goodbye!"
     }
     else {
-        Write-Host "Invalid choice. Enter 1, 2 or 3."
+        Write-Host "Invalid choice. Enter 1, 2 or Q."
     }
 
 } while ($choice -ne "Q")
